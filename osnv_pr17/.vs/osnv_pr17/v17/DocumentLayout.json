@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task3page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task3page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task4page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task4page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task4page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task4page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task1page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task1page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task3page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task3page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\floatnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\floatnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task2page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task2page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task1page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task1page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|c:\\users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\task2page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C676EC0C-6847-4D41-A35D-63BC950BE1FB}|osnv_pr17\\osnv_pr17.csproj|solutionrelative:osnv_pr17\\task2page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Task4Page.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task4Page.xaml.cs",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task4Page.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task4Page.xaml.cs",
+              "RelativeToolTip": "osnv_pr17\\Task4Page.xaml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:09:27.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Task4Page.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task4Page.xaml",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task4Page.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task4Page.xaml",
+              "RelativeToolTip": "osnv_pr17\\Task4Page.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-29T04:08:47.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task3Page.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task3Page.xaml.cs",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task3Page.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task3Page.xaml.cs",
+              "RelativeToolTip": "osnv_pr17\\Task3Page.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:02:27.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Task3Page.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task3Page.xaml",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task3Page.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task3Page.xaml",
+              "RelativeToolTip": "osnv_pr17\\Task3Page.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-29T04:02:11.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Task2Page.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task2Page.xaml.cs",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task2Page.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task2Page.xaml.cs",
+              "RelativeToolTip": "osnv_pr17\\Task2Page.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T08:20:07.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Task2Page.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task2Page.xaml",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task2Page.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task2Page.xaml",
+              "RelativeToolTip": "osnv_pr17\\Task2Page.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-18T08:19:59.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task1Page.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task1Page.xaml.cs",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task1Page.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task1Page.xaml.cs",
+              "RelativeToolTip": "osnv_pr17\\Task1Page.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T08:19:48.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Task1Page.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task1Page.xaml",
+              "RelativeDocumentMoniker": "osnv_pr17\\Task1Page.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Task1Page.xaml",
+              "RelativeToolTip": "osnv_pr17\\Task1Page.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-18T08:19:38.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "osnv_pr17\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\MainWindow.xaml",
+              "RelativeToolTip": "osnv_pr17\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-18T08:18:30.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "osnv_pr17\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\MainWindow.xaml.cs",
+              "RelativeToolTip": "osnv_pr17\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T08:18:27.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Country.cs",
+              "RelativeDocumentMoniker": "osnv_pr17\\Country.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\Country.cs",
+              "RelativeToolTip": "osnv_pr17\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:08:22.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FloatNumber.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\FloatNumber.cs",
+              "RelativeDocumentMoniker": "osnv_pr17\\FloatNumber.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\FloatNumber.cs",
+              "RelativeToolTip": "osnv_pr17\\FloatNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:01:44.876Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
