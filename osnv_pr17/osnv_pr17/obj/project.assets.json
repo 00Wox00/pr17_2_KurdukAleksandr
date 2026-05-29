@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\osnv_pr17.csproj",
+      "projectUniqueName": "C:\\Users\\sasha\\Source\\Repos\\pr17_2_KurdukAleksandr\\osnv_pr17\\osnv_pr17\\osnv_pr17.csproj",
       "projectName": "osnv_pr17",
-      "projectPath": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\osnv_pr17.csproj",
+      "projectPath": "C:\\Users\\sasha\\Source\\Repos\\pr17_2_KurdukAleksandr\\osnv_pr17\\osnv_pr17\\osnv_pr17.csproj",
       "packagesPath": "C:\\Users\\sasha\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sasha\\source\\repos\\osnv_pr17\\osnv_pr17\\obj\\",
+      "outputPath": "C:\\Users\\sasha\\Source\\Repos\\pr17_2_KurdukAleksandr\\osnv_pr17\\osnv_pr17\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

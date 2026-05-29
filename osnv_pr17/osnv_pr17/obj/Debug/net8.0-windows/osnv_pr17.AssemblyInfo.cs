@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("osnv_pr17")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9a57c2d846c78ddfa30e61c1c8e6ef5e93e7e31")]
 [assembly: System.Reflection.AssemblyProductAttribute("osnv_pr17")]
 [assembly: System.Reflection.AssemblyTitleAttribute("osnv_pr17")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
